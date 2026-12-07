@@ -21,7 +21,7 @@
 <b>Dong-A University (동아대학교)</b>
 <ul>
   <li>Major in Computer Engineering</li>
-  <li>Expected Graduation</li>
+  <li>Expected Graduation (2027.02)</li>
 </ul>
 
 <br>
@@ -29,9 +29,9 @@
 <!-- Experience -->
 <h2>💼 Experience</h2>
 
-<h3>Renault Korea | Plant Digitalization Intern</h3>
+<h3>Renault Korea | Digital & Perfomance Transformation</h3>
 
-<p>2026.09 - 2026.12 (Expected)</p>
+<p>2026.09 - 2026.12</p>
 
 <ul>
   <li>제조 현장 디지털화 및 IT 시스템 운영 경험</li>
@@ -62,7 +62,6 @@
   <li>BM25 및 Reranker를 활용한 검색 성능 개선</li>
   <li>RAGAS 기반 검색 및 답변 품질 평가</li>
   <li>Context Precision: 0.64 → 0.84</li>
-  <li>User Satisfaction: 4.5 / 5.0</li>
 </ul>
 
 <p><b>Tech Stack</b></p>
@@ -105,7 +104,6 @@
 <div>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white">
   <img src="https://img.shields.io/badge/CameraX-34A853?style=flat">
   <img src="https://img.shields.io/badge/ML_Kit-4285F4?style=flat&logo=google&logoColor=white">
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white">
@@ -117,10 +115,10 @@
 
 <hr>
 
-<h3>03. Energy Monitoring Dashboard</h3>
+<h3>03. Energy Monitoring Looker Dashboard</h3>
 
 <p>
-  <b>제조 현장 에너지 데이터 모니터링 대시보드</b>
+  <b>제조 현장 에너지 데이터 모니터링 대시보드 분석</b>
 </p>
 
 <p>
@@ -166,7 +164,6 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white">
 </div>
 
 <h3>Database</h3>
@@ -178,14 +175,11 @@
   <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat">
 </div>
 
-<h3>AI & Data Analytics</h3>
+<h3>Data Analytics</h3>
 
 <div>
   <img src="https://img.shields.io/badge/RAG-546E7A?style=flat">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white">
-  <img src="https://img.shields.io/badge/ML_Kit-4285F4?style=flat&logo=google&logoColor=white">
   <img src="https://img.shields.io/badge/Looker-4285F4?style=flat&logo=looker&logoColor=white">
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat">
 </div>
 
 <h3>Infrastructure & Automation</h3>
@@ -221,6 +215,8 @@
 <h2>📜 Certifications</h2>
 
 <ul>
+  <li>리눅스마스터 2급</li>
+  <li>SQLD</li>
   <li>ERP 회계 2급</li>
   <li>전산응용건축제도기능사</li>
   <li>HSK Level 2</li>
