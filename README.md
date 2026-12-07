@@ -18,7 +18,7 @@ Here are some ideas to get you started:
     <div style="text-align: left;"> 
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🙋🏻‍♀️ About me. </h2><br>
             <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> Finding new possibilities in everyday challenges. </div>
-    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> Exploring Data, AI, and IT to Solve Real<li>World Problems. </div> 
+    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> Exploring Data, AI, and IT to Solve Real World Problems. </div> 
     </div>
     <div style="text-align: left;">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🛠️ Skills&Tools </h2> <br> 
