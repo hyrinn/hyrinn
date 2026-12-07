@@ -16,7 +16,8 @@ Here are some ideas to get you started:
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e1b7d4,100:c1aec0&height=180&text=Hi%20There%20👋%20I'm%20Hyorin&animation=fadeIn&fontColor=000000&fontSize=40" />
     </div>
     <div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🙋🏻‍♀️ Finding new possibilities in everyday challenges. </h2>  
+    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🙋🏻‍♀️ About me. </h2><br>
+            <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> Finding new possibilities in everyday challenges. </div>
     <div style="font-weight: 700; font-size: 15px; text-align: left; color: #282d33;"> Exploring Data, AI, and IT to Solve Real<li>World Problems. </div> 
     </div>
     <div style="text-align: left;">
