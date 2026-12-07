@@ -29,7 +29,7 @@
 <!-- Experience -->
 <h2>💼 Experience</h2>
 
-<h3>Renault Korea | Digital & Perfomance Transformation</h3>
+<h3>Renault Korea | Digital & Perfomance Transformation (Intern)</h3>
 
 <p>2026.09 - 2026.12</p>
 
