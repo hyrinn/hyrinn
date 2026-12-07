@@ -2,7 +2,6 @@
 
 <!--
 **hyrinn/hyrinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -14,3 +13,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+![Python] https://img.shields.io/badge/<텍스트>-<색상코드>?style=<스타일>&logo=<로고명>&logoColor=white
