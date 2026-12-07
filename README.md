@@ -42,6 +42,23 @@
 </ul>
 
 <br>
+<!-- Global Experience -->
+<h2>🌏 Global Experience</h2>
+
+<h3>Shenzhen University, China (深圳大学)</h3>
+
+<p>
+  <b>International Exchange Program</b> | 2026.08.10 ~ 2026.08.22
+</p>
+
+<ul>
+  <li>중국 선전대학교 단기 국제 교류 프로그램 참여</li>
+  <li>중국 및 싱가포르 학생들과의 다문화 교류 및 의사소통</li>
+  <li>글로벌 커뮤니케이션 및 문화적 이해 역량 함양</li>
+  <li>글로벌 학생들과 AI Vision 모델 학습 및 프로젝트 수행</li>
+</ul>
+
+<br>
 
 <!-- Projects -->
 <h2>🚀 Projects</h2>
@@ -63,17 +80,6 @@
   <li>RAGAS 기반 검색 및 답변 품질 평가</li>
   <li>Context Precision: 0.64 → 0.84</li>
 </ul>
-
-<p><b>Tech Stack</b></p>
-
-<div>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
-  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=flat">
-  <img src="https://img.shields.io/badge/RAGAS-5C6BC0?style=flat">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white">
-</div>
 
 <br>
 
@@ -99,16 +105,6 @@
   <li>As-Is / To-Be 시스템 아키텍처 설계</li>
 </ul>
 
-<p><b>Tech Stack</b></p>
-
-<div>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white">
-  <img src="https://img.shields.io/badge/CameraX-34A853?style=flat">
-  <img src="https://img.shields.io/badge/ML_Kit-4285F4?style=flat&logo=google&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white">
-</div>
-
 <p><b>Status:</b> Prototype Development</p>
 
 <br>
@@ -131,15 +127,12 @@
   <li>Electricity, Air, Gas, Water 사용량 분석</li>
   <li>Table Calculation 기반 비교 및 평균 지표 구성</li>
   <li>EMS와 Looker 간 데이터 집계 기준 차이 분석</li>
-  <li>수작업 데이터 입력 프로세스 분석 및 개선 방안 검토</li>
 </ul>
 
 <p><b>Tech Stack</b></p>
 
 <div>
   <img src="https://img.shields.io/badge/Looker-4285F4?style=flat&logo=looker&logoColor=white">
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat">
-  <img src="https://img.shields.io/badge/Data_Analytics-546E7A?style=flat">
 </div>
 
 <br>
@@ -206,7 +199,8 @@
 <h2>🏆 Awards</h2>
 
 <ul>
-  <li>지역기업연계 캡스톤디자인 경진대회 2등</li>
+  <li>지역기업연계 캡스톤디자인 경진대회 2등 (</li>
+  <li>FairDay 장려상 (2026.11.05)</li>
 </ul>
 
 <br>
