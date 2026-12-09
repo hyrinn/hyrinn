@@ -59,7 +59,17 @@
 </ul>
 
 <br>
+<h3>Global Vision Workshop, Singapore</h3>
 
+<p>
+  <b>Dong-A Univ. 싱가포르 단기 해외연수</b> | 2025.01.13 ~ 2025.01.17
+</p>
+
+<ul>
+  <li>난양공대(NTU) 방문 및 컴퓨터공학 전공 현지 학생들과 교류</li>
+  <li>싱가포르 국립대(NUS) 캠퍼스 투어</li>
+  <li>Autodesk 동남아시아 총괄본부 방문 및 해외 취업 특강 수강</li>
+</ul>
 <!-- Projects -->
 <h2>🚀 Projects</h2>
 
